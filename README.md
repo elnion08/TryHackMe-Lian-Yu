@@ -1,4 +1,4 @@
-# ⚡ LIAN_YU: PENETRATION TESTING REPORT ⚡
+# ⚡Lab 6 -- LIAN_YU: PENETRATION TESTING REPORT ⚡
 
 > *Machine IP:* 10.48.166.118 </br>
 > *User:* slade </br>
